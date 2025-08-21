@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[7497],{8596:function(e,n,a){a.r(n);var c=a(1405),i=a(8229);(0,c.wb)({modal:{}}),n.default=e=>{if("click:MODAL_CLOSE"===e.name){if((0,i.q7)({event:e.originalEvent,cushion:0,container:".cmpt-modal-container"})&&!e.detail?.close)return;(0,c.XX)("modal")}}}}]);

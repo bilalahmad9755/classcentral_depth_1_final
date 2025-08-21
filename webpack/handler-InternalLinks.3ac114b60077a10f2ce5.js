@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[3016],{3523:function(i,n,o){o.r(n),n.default=i=>{if("click:INTERNAL_LINK"===i.name)i.detail.path&&window.location.origin&&(window.location.href=`${window.location.origin}${i.detail.path}`)}}}]);

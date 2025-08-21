@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk=self.webpackChunk||[]).push([[775],{1930:function(e,a,t){t.r(a);var n=t(8229),A=t(9320);a.default=e=>{if("click:HIDE_LANG_DIALOG"===e.name)(0,n.fq)(`[data-name=${e.detail.target}]`).then((e=>{e.remove()})),(0,A.A)("LOCALIZATION/HIDE_LANG_DIALOG")}}}]);
